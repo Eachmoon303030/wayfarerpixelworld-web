@@ -1,0 +1,11 @@
+Copyright © 2026 Eachmoon Barman (EB). All rights reserved.
+
+Wayfarer Pixel World (working name) and its source code, design, artwork and logo are the work of Eachmoon Barman (EB).
+
+No permission is granted to copy, modify, distribute, sublicense, sell, or use this software, its source code or any part of it, in source or compiled form, without prior written permission from Eachmoon Barman.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+Separate works, not covered by the above:
+- The bundled three.js library (vendor/three.min.js) is under the MIT licence; see three.LICENSE.txt beside it.
+No fonts are bundled; all text uses system fonts.
